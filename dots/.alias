@@ -14,10 +14,14 @@ alias yaysh='yay -Ss'
 
 # Cleanup
 cleanup() {
-    if [[ -n $(pacman -Qtdq) ]]; then
-        sudo pacman -Rsun $(pacman -Qtdq) --noconfirm
+    local -a orphans=()
+    mapfile -t orphans < <(pacman -Qtdq)
+
+    if ((${#orphans[@]})); then
+        sudo pacman -Rns -- "${orphans[@]}" || return
     fi
-    sudo pacman -Sc --noconfirm    
+
+    sudo pacman -Sc --noconfirm
 }
 
 mkcd() {
@@ -28,3 +32,7 @@ mkcd() {
 depsearch() {
     pacman -Qi "$1" | grep "Required By"
 }
+
+# shortcuts
+alias code="codium-insiders"
+

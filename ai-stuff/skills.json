@@ -46,5 +46,38 @@
     {
         "name": "usestrix-strix",
         "sourceUrl": "usestrix/strix"
+    },
+    {
+        "name": "unslop",
+        "sourceUrl": "theclaymethod/unslop"
+    },
+    {
+        "name": "fallow-skills",
+        "sourceUrl": "fallow-rs/fallow-skills"
+    },
+    {
+        "name": "hyperframes",
+        "sourceUrl": "heygen-com/hyperframes"
+    },
+    {
+        "name": "GSAP",
+        "sourceUrl": "https://github.com/greensock/gsap-skills"
+    },
+    {
+        "name": "BMAD-Method",
+        "sourceUrl": "bmad-code-org/BMAD-METHOD"
+    },
+    {
+        "name": "design-taste-frontend",
+        "sourceUrl": "https://github.com/Leonxlnx/taste-skill"
+    },
+    {
+        "name": "pstack",
+        "sourceUrl": "backnotprop/pstack"
+    },
+    {
+        "name": "plannotator",
+        "sourceUrl": "backnotprop/plannotator"
     }
+
 ]

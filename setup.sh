@@ -20,7 +20,7 @@ source "$(dirname "$0")/modules/git_setup.sh"
 source "$(dirname "$0")/modules/nextdns.sh"
 source "$(dirname "$0")/modules/cleanup.sh"
 source "$(dirname "$0")/modules/verify_install.sh"
-
+source "$(dirname "$0")/modules/clone_repos.sh"
 
 # --- Execution ---
 
@@ -36,5 +36,15 @@ setup_editor
 setup_git
 setup_interactive_installers
 verify_install
+clone_repos
+
+TARGET_DIRECTORY="${HOME}/.config/nvim"
+
+if [[ ! -d "$TARGET_DIRECTORY" ]]; then
+    cp -r "$PWD/utils/nvim/" "$TARGET_DIRECTORY/" 
+    log "✅ nvim config copied successfully."
+else
+    log "ℹ️ nvim folder already exists."
+fi
 
 log "Setup complete! Please reboot to apply all changes."
