@@ -14,11 +14,20 @@ alias yaysh='yay -Ss'
 
 # Cleanup
 cleanup() {
-    local -a orphans=()
-    mapfile -t orphans < <(pacman -Qtdq)
+    local output
+    local -a orphans
+
+    output=$(pacman -Qtdq 2>/dev/null) || :
+    if [[ -n $output ]]; then
+        orphans=("${(@f)output}")
+    else
+        orphans=()
+    fi
 
     if ((${#orphans[@]})); then
-        sudo pacman -Rns -- "${orphans[@]}" || return
+        sudo pacman -Rns --noconfirm -- "${orphans[@]}" || return
+    else
+        print "No orphan packages found."
     fi
 
     sudo pacman -Sc --noconfirm
