@@ -7,13 +7,15 @@ PACKAGES_TO_CHECK=(
     uv
     codium-insiders
     protonvpn
-    brave-browser-nightly
+    helium-browser-beta-bin
     nextdns
-    spotifast
+    spotify-adblock
     jq
     wl-clipboard
     unzip
     ABDownloadManager
+    telegram-desktop
+    signal-desktop-beta
 )
 
 verify_install() {

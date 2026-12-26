@@ -33,8 +33,8 @@ optimize_ssd_system
 setup_shell
 cleanup
 setup_editor
-setup_git
 setup_interactive_installers
+setup_git
 verify_install
 clone_repos
 

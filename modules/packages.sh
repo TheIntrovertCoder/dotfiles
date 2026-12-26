@@ -1,7 +1,7 @@
 #!/bin/zsh
 
-PACMAN_PKGS=(base-devel proton-vpn-cli unzip neovim jq wl-clipboard ab-download-manager-bin )
-AUR_PKGS=(helium-browser-beta-bin vscodium-insiders-bin spotifast-bin)
+PACMAN_PKGS=(base-devel proton-vpn-cli unzip neovim jq wl-clipboard telegram-desktop)
+AUR_PKGS=(helium-browser-beta-bin vscodium-insiders-bin spotify-adblock ab-download-manager-bin signal-desktop-beta)
 PKGS_TO_REMOVE=(firefox)
 
 uninstall_packages() {
